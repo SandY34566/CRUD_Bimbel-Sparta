@@ -1,0 +1,68 @@
+body {
+  background: linear-gradient(135deg, #e0f7fa 0%, #b2ebf2 100%);
+  min-height: 100vh;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+}
+
+/* Menghilangkan background putih container */
+.container {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+
+/* NAVBAR DENGAN GAMBAR LATAR BELAKANG */
+
+
+.navbar {
+  border-bottom: 3px solid #ffc107;
+  background-color: #343a40 !important;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  height: 200px;
+
+  /* Gambar latar belakang */
+  background-image: 
+        /* Lapisan hitam semi-transparan (overlay) agar teks putih terbaca */ linear-gradient(
+      rgba(0, 0, 0, 0.4),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://i.pinimg.com/1200x/fa/27/61/fa27610b9d7e83baf53bcbff1512bc97.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: 2;
+}
+
+/* Branding navbar */
+.navbar-brand {
+  color: white !important;
+  font-size: 1.5rem; /* Tambah ukuran agar menonjol */
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+/* Judul halaman */
+.text-center {
+  color: #007bb6;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.5);
+}
+
+/* Tabel */
+.table {
+  background-color: white;
+  border: 1px solid #dee2e6;
+}
+
+.table-dark th {
+  background-color: #343a40 !important;
+  border-color: #454d55;
+  color: white;
+}
